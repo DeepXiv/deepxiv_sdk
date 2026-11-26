@@ -638,6 +638,13 @@ agent = Agent(
     model="openai/gpt-4o-mini"
 )
 
+# MartLLM
+agent = Agent(
+    api_key="your_martllm_key",
+    base_url="https://api.martllm.com/v1",
+    model="deepseek/deepseek-v4.1-flash"
+)
+
 # Local Ollama
 agent = Agent(
     api_key="ollama",  # dummy key
