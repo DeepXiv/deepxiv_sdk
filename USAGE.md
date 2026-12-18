@@ -646,6 +646,24 @@ agent = Agent(
 )
 ```
 
+#### Cheaper Inference
+
+For Cheaper Inference, set `CHEAPER_INFERENCE_API_KEY` for model calls and
+`DEEPXIV_TOKEN` for paper access. Choose a model that supports Chat Completions
+and tool calls. An agent query can make multiple billable requests.
+
+```python
+import os
+from deepxiv_sdk import Agent, Reader
+
+agent = Agent(
+    api_key=os.environ["CHEAPER_INFERENCE_API_KEY"],
+    base_url="https://api.cheaperinference.com/v1",
+    model="gpt-4.1-mini",
+    reader=Reader(token=os.getenv("DEEPXIV_TOKEN")),
+)
+```
+
 ## Best Practices
 
 ### 1. Use Appropriate Loading Strategy
