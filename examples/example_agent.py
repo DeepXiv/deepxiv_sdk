@@ -52,6 +52,15 @@ def main():
     #     print_process=True
     # )
     
+    # Option 5: Cheaper Inference (replace Option 1 with this block)
+    # agent = Agent(
+    #     api_key=os.environ["CHEAPER_INFERENCE_API_KEY"],
+    #     base_url="https://api.cheaperinference.com/v1",
+    #     model="gpt-4.1-mini",
+    #     reader=reader,
+    #     print_process=True,
+    # )
+
     print("\n" + "=" * 80)
     print("Example 1: Search and analyze papers on a topic")
     print("=" * 80)

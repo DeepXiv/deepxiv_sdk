@@ -639,6 +639,24 @@ agent = Agent(
 )
 ```
 
+#### Cheaper Inference
+
+使用 Cheaper Inference 时，设置 `CHEAPER_INFERENCE_API_KEY` 用于模型调用，
+设置 `DEEPXIV_TOKEN` 用于读取论文。请选择支持 Chat Completions 和工具调用的模型。
+一次智能体查询可能会产生多次计费请求。
+
+```python
+import os
+from deepxiv_sdk import Agent, Reader
+
+agent = Agent(
+    api_key=os.environ["CHEAPER_INFERENCE_API_KEY"],
+    base_url="https://api.cheaperinference.com/v1",
+    model="gpt-4.1-mini",
+    reader=Reader(token=os.getenv("DEEPXIV_TOKEN")),
+)
+```
+
 ## 最佳实践
 
 ### 1. 使用适当的加载策略
